@@ -1,0 +1,174 @@
+{
+  "split": "test_partial",
+  "n": 627,
+  "target_n": 1000,
+  "remaining_n": 373,
+  "completion_fraction": 0.627,
+  "paused_utc": "2026-11-30T04:53:06.843983+00:00",
+  "pause_note": "Run paused at the user's request; partial findings are interim, not the preplanned 1,000-item result.",
+  "model": "qwen3:4b-instruct",
+  "source_items_sha256": "46c26a2e186f28d2cb985fccc3ccf013312aedabb8ec766614fc6b6da36a5855",
+  "test_config_sha256": "9989bd59968757b5b4e89bc162b4dcf8e2b61425a1e41ed24fdbb6218cfbbb46",
+  "test_freeze_sha256": "9a9ee6b7517dfcdbab36d39010dd71167966c5d74932f3055c4e3bad9fceab5e",
+  "arms": {
+    "N": {
+      "correct": 348,
+      "n": 627,
+      "accuracy": 0.5550239234449761,
+      "wilson95": [
+        0.5159070232800608,
+        0.5934706960109158
+      ],
+      "valid": 627,
+      "valid_rate": 1.0,
+      "accuracy_among_valid": 0.5550239234449761,
+      "status_counts": {
+        "VALID": 627
+      },
+      "mean_elapsed_s": 1.426669325359445
+    },
+    "G": {
+      "correct": 353,
+      "n": 627,
+      "accuracy": 0.5629984051036683,
+      "wilson95": [
+        0.5239064544451184,
+        0.6013231082213619
+      ],
+      "valid": 627,
+      "valid_rate": 1.0,
+      "accuracy_among_valid": 0.5629984051036683,
+      "status_counts": {
+        "VALID": 627
+      },
+      "mean_elapsed_s": 2.273250147059376
+    },
+    "R": {
+      "correct": 347,
+      "n": 627,
+      "accuracy": 0.5534290271132376,
+      "wilson95": [
+        0.5143083442441644,
+        0.5918990063717112
+      ],
+      "valid": 627,
+      "valid_rate": 1.0,
+      "accuracy_among_valid": 0.5534290271132376,
+      "status_counts": {
+        "VALID": 627
+      },
+      "mean_elapsed_s": 3.0387236151544963
+    },
+    "R_E": {
+      "correct": 344,
+      "n": 627,
+      "accuracy": 0.5486443381180224,
+      "wilson95": [
+        0.509514713867055,
+        0.5871815307235184
+      ],
+      "valid": 627,
+      "valid_rate": 1.0,
+      "accuracy_among_valid": 0.5486443381180224,
+      "status_counts": {
+        "VALID": 627
+      },
+      "mean_elapsed_s": 1.5344347247183234
+    }
+  },
+  "paired": {
+    "G": {
+      "rescue": 32,
+      "harm": 27,
+      "net_questions": 5,
+      "delta_percentage_points": 0.797448165869219,
+      "exact_mcnemar_p": 0.6029232012571504,
+      "both_correct": 321,
+      "both_wrong": 247
+    },
+    "R": {
+      "rescue": 56,
+      "harm": 57,
+      "net_questions": -1,
+      "delta_percentage_points": -0.15948963317384823,
+      "exact_mcnemar_p": 1.0,
+      "both_correct": 291,
+      "both_wrong": 223,
+      "source_cluster_bootstrap95_pp": {
+        "clusters": 49,
+        "ci95": [
+          -3.401360544217687,
+          2.9810298102981028
+        ],
+        "unit": "retrieved feedback-source memory ID; resampling preserves within-source clustering",
+        "iterations": 20000
+      }
+    },
+    "R_E": {
+      "rescue": 0,
+      "harm": 4,
+      "net_questions": -4,
+      "delta_percentage_points": -0.6379585326953707,
+      "exact_mcnemar_p": 0.125,
+      "both_correct": 344,
+      "both_wrong": 279,
+      "source_cluster_bootstrap95_pp": {
+        "clusters": 49,
+        "ci95": [
+          -1.25,
+          -0.15408320493066255
+        ],
+        "unit": "retrieved feedback-source memory ID; resampling preserves within-source clustering",
+        "iterations": 20000
+      }
+    }
+  },
+  "evaluator": {
+    "target": "query-level applicability, not memory storage quality",
+    "n_completed_items": 627,
+    "logged_for_completed_items": 627,
+    "verdict_counts": {
+      "NOT_APPLICABLE": 564,
+      "UNCERTAIN": 56,
+      "APPLICABLE": 7
+    },
+    "valid_rate": 1.0,
+    "accepted_and_injected": 7,
+    "acceptance_rate": 0.011164274322169059
+  },
+  "retrieval": {
+    "R": {
+      "top1_found": 627,
+      "top1_coverage": 1.0,
+      "injected": 627,
+      "injection_rate": 1.0,
+      "unique_source_memories_retrieved": 49,
+      "mean_similarity": 0.35405951766876514
+    },
+    "R_E": {
+      "top1_found": 627,
+      "top1_coverage": 1.0,
+      "injected": 7,
+      "injection_rate": 0.011164274322169059,
+      "unique_source_memories_retrieved": 49,
+      "mean_similarity": 0.35405951766876514
+    }
+  },
+  "limits": [
+    "Only the first fully paired questions in a fixed 1,000-item test sample are included; 373 questions remain unrun.",
+    "These interim test outcomes have now been inspected; do not use them to tune settings before any later continuation.",
+    "The partial sample follows the fixed selected order and is not a separately randomized 627-item confirmation set.",
+    "One model and one feedback bank were used; source-cluster intervals describe this bank only.",
+    "Benchmark exam accuracy is not clinical validation, clinical safety evidence, or medical advice.",
+    "No clinician reviewed answer-key corrections or evaluator judgments."
+  ],
+  "response_status_counts_all_logged": {
+    "VALID": 2508
+  },
+  "evaluator_status_counts_all_logged": {
+    "VALID": 628
+  },
+  "evaluator_extra_or_unpaired_ids": [
+    "974aa4db-e3d2-49eb-900b-12664edeec0b"
+  ]
+}

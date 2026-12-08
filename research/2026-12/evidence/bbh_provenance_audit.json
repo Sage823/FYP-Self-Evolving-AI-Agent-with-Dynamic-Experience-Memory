@@ -1,0 +1,55 @@
+{
+  "audit_utc": "2026-12-08T15:07:41.104244+00:00",
+  "passed": true,
+  "new_model_calls": 0,
+  "checks": [
+    "frozen runtime/analysis hashes",
+    "actual model digest and inference configuration",
+    "all sources are real feedback errors",
+    "exact target/context/messages without grader gold field",
+    "full serialized payload hashes",
+    "raw answer regrading"
+  ],
+  "runs": {
+    "qwen3_instruct_test": {
+      "native_outputs": 4192,
+      "unique_questions": 1048,
+      "statuses": {
+        "VALID": 4192
+      },
+      "responses_sha256": "96f5b01716b44d1012e1dba68949037cacf5aa7f1b164cd70d9eefa1d181cd40"
+    },
+    "qwen3_instruct_label_diagnostic": {
+      "native_outputs": 700,
+      "unique_questions": 350,
+      "statuses": {
+        "VALID": 700
+      },
+      "responses_sha256": "fcf0396555641e219d92a92ef71378fc9d6b62d2a4db106072567d66ddd1b38d"
+    },
+    "qwen3_instruct_boolean_fixed": {
+      "native_outputs": 175,
+      "unique_questions": 175,
+      "statuses": {
+        "VALID": 175
+      },
+      "responses_sha256": "2ffb3ecce4d112a3d2c895a1d12e0a5bea85e37d3167b9c741c898f6d7a3fd3b"
+    },
+    "controlled_boolean_test": {
+      "native_outputs": 5000,
+      "unique_questions": 1000,
+      "statuses": {
+        "VALID": 5000
+      },
+      "responses_sha256": "3a947d8ee1fa6e37ca4a3c6af47d1ae1ee02c6509cf7e66bbf6357a8bc6c2562"
+    },
+    "label_diagnostic_repeat": {
+      "native_outputs": 700,
+      "unique_questions": 350,
+      "statuses": {
+        "VALID": 700
+      },
+      "responses_sha256": "2a1159cadc8799b44140a1cfaac49b39212d6dc68cf2629f9daf91029e234afd"
+    }
+  }
+}

@@ -1,5 +1,16 @@
 # Experience Memory for a Self-Evolving LLM Agent
 
+## December 2026 research audit
+
+The [Chinese audit overview](research/2026-12/项目审计摘要.md) and
+[full research audit](research/2026-12/PROJECT_AUDIT.md) reconcile this tracked
+November 9 code branch with later experiments kept in a separate, unversioned
+workcopy. Its [evidence manifest](research/2026-12/EVIDENCE_MANIFEST.md) and
+[next-study protocol](research/2026-12/NEXT_STUDY_PROTOCOL.md) distinguish
+completed results, interim observations, and proposed work. The original README
+below describes the tracked implementation and its October pilot; it is not a
+summary of the later BBH or MedMCQA studies.
+
 This repository is a fresh implementation of the FYP proposal **Self-Evolving AI
 Agent with Dynamic Experience Memory** (COMP 4981, supervisor: Prof. LI Xiaomeng).
 It does not import conclusions or result files from an earlier exploratory folder.
